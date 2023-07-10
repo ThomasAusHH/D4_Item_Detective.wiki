@@ -1,5 +1,3 @@
-# README
-
 ## Item Checker
 
 This python program provides a graphical user interface (GUI) for selecting item classes and affixes, and scans your screen for items of the selected class that have the chosen affixes using OpenCV and Pytesseract. It's a helpful tool for games where you need to keep track of specific types of items and their characteristics (affixes).
